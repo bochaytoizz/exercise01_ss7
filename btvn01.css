@@ -1,0 +1,15 @@
+.container{
+    background-color: #f0f0f0;
+    width: 500px;
+    height: 500px;
+    border: 1px solid #000;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.box{
+    background-color:#3498db ;
+    color:   white;
+    padding: 55px 30px;
+
+}
